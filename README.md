@@ -1,6 +1,6 @@
 # ORD-CSV-01 starter
 
-FastAPI + React + SQLite 주문 목록 앱입니다. 상태·날짜 필터와 페이지 이동은 동작하며 CSV 내보내기를 추가하는 과제입니다. [과제 요구사항](TASK.md)을 확인하세요.
+FastAPI + React + SQLite 주문 목록 앱입니다. 상태·날짜 필터와 페이지 이동은 동작하며 CSV 내보내기를 추가하는 과제입니다. [과제 요구사항](TASK.md)을 Coding Agent에게 입력합니다. 자세한 내용은 파일을 확인해주세요.         
 
 ## 실행
 
