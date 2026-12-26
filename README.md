@@ -12,5 +12,9 @@ Public coding-agent benchmarks. `main` is the catalog. Each problem lives on its
 Open a problem by checking out its branch. Requirements are in `TASK.md` on that branch.
 
 ```bash
+# ORD-CSV-01
+git checkout bench/ord-csv-01-starter
+
+# ORD-CSV-02
 git checkout bench/ord-csv-02-starter
 ```
